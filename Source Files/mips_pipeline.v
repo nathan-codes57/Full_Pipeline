@@ -47,9 +47,9 @@ fetch f1(
 Decode d2(
 .clk(clk), .rst(rst),
 .Instruction(Instruction),
-.WriteReg(),//WriteReg
-.WriteData(),//WriteData
-.RegWrite(),//RegWrite
+.WriteReg(WriteReg),//WriteReg
+.WriteData(WriteData),//WriteData
+.RegWrite(RegWrite),//RegWrite
 .NPC_in(if_id_npc),
 .WB_out(WB_out),
 .M_out(M_out),
